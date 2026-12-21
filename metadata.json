@@ -1,0 +1,6 @@
+{
+  "name": "Casper Humane Society — Redesign Concept",
+  "description": "Unofficial multi-page redesign concept for Casper Humane Society, a no-kill 501(c)(3) animal shelter in Casper, Wyoming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
